@@ -34,6 +34,24 @@
   ]
  },
  {
+  "start": "2026-12-17",
+  "end": "2027-01-02",
+  "cause": "Holiday Season and New Year",
+  "colors": [
+   "#2FBF5B",
+   "#E4243B",
+   "#F6F8FC"
+  ]
+ },
+ {
+  "start": "2027-01-15",
+  "end": "2027-01-18",
+  "cause": "Martin Luther King Jr. Day",
+  "colors": [
+   "#2C6BFF"
+  ]
+ },
+ {
   "start": "2027-02-23",
   "end": "2027-02-28",
   "cause": "Dominican Cultural Heritage Celebration",
@@ -41,6 +59,22 @@
    "#E4243B",
    "#2C6BFF",
    "#F6F8FC"
+  ]
+ },
+ {
+  "start": "2027-03-12",
+  "end": "2027-03-17",
+  "cause": "St. Patrick\u2019s Day (March 17)",
+  "colors": [
+   "#2FBF5B"
+  ]
+ },
+ {
+  "start": "2027-04-22",
+  "end": "2027-04-22",
+  "cause": "Earth Day (April 22)",
+  "colors": [
+   "#2FBF5B"
   ]
  },
  {
@@ -57,6 +91,83 @@
   "cause": "World Lyme Day (May 1) & Lyme Disease Awareness Month",
   "colors": [
    "#2FBF5B"
+  ]
+ },
+ {
+  "start": "2027-05-28",
+  "end": "2027-05-31",
+  "cause": "Memorial Day (May 31)",
+  "colors": [
+   "#E4243B",
+   "#F6F8FC",
+   "#2C6BFF"
+  ]
+ },
+ {
+  "start": "2027-06-01",
+  "end": "2027-06-30",
+  "cause": "Pride Month",
+  "colors": [
+   "#E40303",
+   "#FF8C00",
+   "#FFED00",
+   "#008026",
+   "#004DFF",
+   "#750787"
+  ]
+ },
+ {
+  "start": "2027-06-18",
+  "end": "2027-06-20",
+  "cause": "Juneteenth (June 19th)",
+  "colors": [
+   "#E4243B"
+  ]
+ },
+ {
+  "start": "2027-07-02",
+  "end": "2027-07-05",
+  "cause": "Independence Day (July 4)",
+  "colors": [
+   "#E4243B",
+   "#F6F8FC",
+   "#2C6BFF"
+  ]
+ },
+ {
+  "start": "2027-09-03",
+  "end": "2027-09-06",
+  "cause": "Labor Day (September 6)",
+  "colors": [
+   "#E4243B",
+   "#F6F8FC",
+   "#2C6BFF"
+  ]
+ },
+ {
+  "start": "2027-09-15",
+  "end": "2027-10-15",
+  "cause": "National Hispanic Heritage Month",
+  "colors": [
+   "#FF8A2A"
+  ]
+ },
+ {
+  "start": "2027-10-29",
+  "end": "2027-10-31",
+  "cause": "Halloween (October 31)",
+  "colors": [
+   "#FF8A2A"
+  ]
+ },
+ {
+  "start": "2027-11-11",
+  "end": "2027-11-14",
+  "cause": "Veteran's Day (November 11)",
+  "colors": [
+   "#E4243B",
+   "#F6F8FC",
+   "#2C6BFF"
   ]
  },
  {
